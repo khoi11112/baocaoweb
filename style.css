@@ -1353,3 +1353,145 @@ footer a {
     text-align: center;
   }
 }
+
+@media (max-width: 760px) {
+  .home-page .hero {
+    height: 480px;
+    min-height: 480px;
+    flex-basis: 480px;
+    background-position: center 52%;
+  }
+
+  .home-page .navbar {
+    position: relative;
+    z-index: 5;
+  }
+
+  .home-page .brand {
+    font-size: 15px;
+    letter-spacing: 0.01em;
+  }
+
+  .home-page .menu-toggle {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    cursor: pointer;
+  }
+
+  .home-page .nav-links {
+    top: calc(100% - 4px);
+    left: 0;
+    right: 0;
+    padding: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 16px;
+    background: rgba(25, 38, 49, 0.96);
+    box-shadow: 0 16px 36px rgba(9, 23, 35, 0.28);
+    backdrop-filter: blur(14px);
+  }
+
+  .home-page .nav-links a {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    padding-inline: 14px;
+    border-radius: 10px;
+  }
+
+  .home-page .nav-links a.active {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  .home-page .menu-toggle:focus-visible,
+  .home-page .nav-links a:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 3px;
+  }
+
+  .home-page .hero-content {
+    height: 330px;
+    padding-inline: 4px;
+  }
+
+  .home-page .hero-content h1 {
+    max-width: 100%;
+    font-size: clamp(32px, 9vw, 42px);
+    line-height: 1.08;
+  }
+
+  .home-page .hero-content p {
+    width: 100%;
+    max-width: 320px;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .home-page .subscribe {
+    padding: 28px 20px;
+  }
+
+  .home-page .subscribe h2 {
+    font-size: clamp(18px, 5vw, 21px);
+    line-height: 1.35;
+  }
+
+  .home-page .subscribe-form {
+    height: 50px;
+    grid-template-columns: minmax(0, 1fr) 100px;
+    gap: 8px;
+  }
+
+  .home-page .subscribe-form input,
+  .home-page .subscribe-form button {
+    border-radius: 12px;
+  }
+
+  .home-page .subscribe-form input {
+    min-width: 0;
+    padding-inline: 14px;
+    font-size: 13px;
+  }
+
+  .home-page .subscribe-form button {
+    font-size: 13px;
+  }
+
+  .home-page .home-destinations {
+    padding: 28px 0 calc(36px + env(safe-area-inset-bottom));
+  }
+
+  .home-page .home-destinations .destination-grid {
+    gap: 16px;
+  }
+
+  .home-page .home-destinations .destination-card {
+    height: auto;
+    min-height: 0;
+    padding: 12px 12px 18px;
+    border-radius: 18px;
+  }
+
+  .home-page .home-destinations .destination-card img {
+    height: clamp(165px, 52vw, 210px);
+    border-radius: 12px;
+  }
+
+  .home-page .home-destinations .destination-card h3 {
+    margin: 14px 0 6px;
+    font-size: 18px;
+  }
+
+  .home-page .home-destinations .destination-card p {
+    max-width: 300px;
+    margin-bottom: 0;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .home-page footer {
+    padding: 20px 15px;
+    line-height: 1.6;
+  }
+}
