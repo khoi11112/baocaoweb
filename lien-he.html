@@ -7,25 +7,41 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=12">
 </head>
-<body>
+<body class="contact-showcase-page">
+  <nav class="about-top-nav" aria-label="Điều hướng chính">
+    <div class="about-nav-links">
+      <a href="index.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg>
+        <span>Trang chủ</span>
+      </a>
+      <a href="dia-diem.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-13a7 7 0 1 0-14 0c0 6.8 7 13 7 13Zm0-10a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg>
+        <span>Địa điểm</span>
+      </a>
+      <a href="gioi-thieu.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-14a1.2 1.2 0 1 0 0-2.4A1.2 1.2 0 0 0 12 8Zm-1.2 2h2.4v7h-2.4z"/></svg>
+        <span>Giới thiệu</span>
+      </a>
+      <a class="active" href="lien-he.html" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM4 7l8 6 8-6"/></svg>
+        <span>Liên hệ</span>
+      </a>
+    </div>
+  </nav>
   <header class="hero page-header contact-header" id="trang-chu">
-    <nav class="navbar container" aria-label="Điều hướng chính">
-      <a class="brand" href="index.html">Du Lịch Việt Nam</a>
-      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="index.html">Trang chủ</a>
-        <a href="gioi-thieu.html">Giới thiệu</a>
-        <a href="dia-diem.html">Địa điểm</a>
-        <a class="active" href="lien-he.html">Liên hệ</a>
-        <a href="chi-tiet.html">Chi tiết</a>
+    <div class="contact-hero-content">
+      <div class="contact-title-row">
+        <h1>Liên Hệ</h1>
+        <svg class="contact-title-plane" viewBox="0 0 32 32" aria-hidden="true"><path d="m29 3-8 26-5-11-11-5 24-10ZM16 18 7 27" /></svg>
       </div>
-    </nav>
-    <div class="hero-content container">
-      <h1>Liên Hệ</h1>
+      <span class="contact-title-swish" aria-hidden="true"></span>
       <p>Hãy cho chúng tôi biết kế hoạch du lịch của bạn</p>
     </div>
+    <svg class="contact-top-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 15C95 18 124 2 210 9s114 22 205 20 123-19 207-16 121 18 207 16 127-22 212-18 105 13 159 3v26H0Z" />
+    </svg>
   </header>
 
   <main>
@@ -34,11 +50,10 @@
         <div class="contact-info">
           <p class="eyebrow">Thông tin liên hệ</p>
           <h2>Kết Nối Với Chúng Tôi</h2>
-          <p>Đội ngũ Du Lịch Việt Nam luôn sẵn sàng hỗ trợ bạn tìm hiểu địa điểm, lịch trình và trải nghiệm phù hợp.</p>
+          <p>Đội ngũ Du Lịch Việt Nam luôn sẵn sàng hỗ trợ bạn tìm hiểu địa điểm, lịch trình và trải nghiệm phù hợp. Nếu bạn chưa biết bắt đầu từ đâu, hãy chia sẻ mong muốn của mình với chúng tôi để được gợi ý những điểm đến thú vị trên khắp Việt Nam. Chúng tôi cũng có thể giúp bạn tham khảo thời gian du lịch, các hoạt động nổi bật và lựa chọn hành trình phù hợp với sở thích của bạn.</p>
           <address class="contact-list">
             <a class="contact-item" href="https://maps.google.com/?q=TP.+Vinh+Long,+Vietnam" target="_blank" rel="noopener"><span class="contact-icon">⌖</span><span><strong>Địa chỉ</strong> TP. Vĩnh Long</span></a>
             <a class="contact-item" href="tel:+84343139557"><span class="contact-icon">☎</span><span><strong>Điện thoại</strong>(+84) 343 139 557</span></a>
-            <a class="contact-item" href="mailto:khoidangkho1i@gmail.com"><span class="contact-icon">✉</span><span><strong>Email</strong>khoidangkho1i@gmail.com</span></a>
           </address>
         </div>
         <form class="contact-form" id="contact-form">
@@ -49,27 +64,15 @@
             <div class="form-row"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" placeholder="Nhập địa chỉ email" required></div>
           </div>
           <div class="form-row"><label for="subject">Chủ đề</label><input id="subject" name="subject" type="text" placeholder="Bạn cần hỗ trợ về?"></div>
-          <div class="form-row"><label for="message">Nội dung</label><textarea id="message" name="message" rows="5" placeholder="Nhập nội dung tin nhắn" required></textarea></div>
-          <button class="contact-submit" type="submit">Gửi liên hệ</button>
+          <div class="form-row form-message-row"><label for="message">Nội dung</label><textarea id="message" name="message" rows="5" placeholder="Nhập nội dung tin nhắn" required></textarea></div>
+          <button class="contact-submit" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM11 13l5-5" /></svg>Gửi tin nhắn</button>
           <p class="form-status" role="status"></p>
         </form>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>Du Lịch Việt Nam, Copyright © 2026</p>
-    <a href="mailto:khoidangkho1i@gmail.com">khoidangkho1i@gmail.com</a>
-  </footer>
-
   <script>
-    const menuButton = document.querySelector('.menu-toggle');
-    const navLinks = document.querySelector('.nav-links');
-    menuButton.addEventListener('click', () => {
-      const isOpen = navLinks.classList.toggle('open');
-      menuButton.setAttribute('aria-expanded', String(isOpen));
-    });
-
     document.querySelector('.contact-form').addEventListener('submit', (event) => {
       event.preventDefault();
       const status = event.currentTarget.querySelector('.form-status');

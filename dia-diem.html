@@ -7,25 +7,41 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=18">
 </head>
-<body>
+<body class="destinations-page">
+  <nav class="about-top-nav" aria-label="Điều hướng chính">
+    <div class="about-nav-links">
+      <a href="index.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg>
+        <span>Trang chủ</span>
+      </a>
+      <a class="active" href="dia-diem.html" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-13a7 7 0 1 0-14 0c0 6.8 7 13 7 13Zm0-10a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg>
+        <span>Địa điểm</span>
+      </a>
+      <a href="gioi-thieu.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-14a1.2 1.2 0 1 0 0-2.4A1.2 1.2 0 0 0 12 8Zm-1.2 2h2.4v7h-2.4z"/></svg>
+        <span>Giới thiệu</span>
+      </a>
+      <a href="lien-he.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM4 7l8 6 8-6"/></svg>
+        <span>Liên hệ</span>
+      </a>
+    </div>
+  </nav>
   <header class="hero page-header destinations-header" id="trang-chu">
-    <nav class="navbar container" aria-label="Điều hướng chính">
-      <a class="brand" href="index.html">Du Lịch Việt Nam</a>
-      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="index.html">Trang chủ</a>
-        <a href="gioi-thieu.html">Giới thiệu</a>
-        <a class="active" href="dia-diem.html">Địa điểm</a>
-        <a href="lien-he.html">Liên hệ</a>
-        <a href="chi-tiet.html">Chi tiết</a>
+    <div class="destinations-hero-content">
+      <div class="destinations-title-row">
+        <h1>Địa Điểm Nổi Tiếng</h1>
+        <svg class="destinations-title-plane" viewBox="0 0 32 32" aria-hidden="true"><path d="m29 3-8 26-5-11-11-5 24-10ZM16 18 7 27" /></svg>
       </div>
-    </nav>
-    <div class="hero-content container">
-      <h1>Địa Điểm Nổi Tiếng</h1>
+      <span class="destinations-title-swish" aria-hidden="true"></span>
       <p>Khám phá cảnh quan và văn hóa đặc sắc khắp ba miền</p>
     </div>
+    <svg class="destinations-top-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 15C95 18 124 2 210 9s114 22 205 20 123-19 207-16 121 18 207 16 127-22 212-18 105 13 159 3v26H0Z" />
+    </svg>
   </header>
 
   <main>
@@ -37,10 +53,22 @@
         </div>
 
         <div class="places-filter" aria-label="Lọc địa điểm">
-          <button class="filter-button active" type="button" data-region="all">Tất cả</button>
-          <button class="filter-button" type="button" data-region="north">Miền Bắc</button>
-          <button class="filter-button" type="button" data-region="central">Miền Trung</button>
-          <button class="filter-button" type="button" data-region="south">Miền Nam</button>
+          <button class="filter-button active" type="button" data-region="all" aria-label="Tất cả địa điểm">
+            <span class="filter-icon filter-icon-grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span>Tất cả</span>
+          </button>
+          <button class="filter-button" type="button" data-region="north" aria-label="Địa điểm miền Bắc">
+            <svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18l5-7 3 4 3-5 7 8H3z"/><path d="M8 11l2-3 2 2"/></svg>
+            <span>Miền Bắc</span>
+          </button>
+          <button class="filter-button" type="button" data-region="central" aria-label="Địa điểm miền Trung">
+            <svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M8 21l4-18 4 18M6 14l12 0M7 10l10 0"/><path d="M9 21h6"/></svg>
+            <span>Miền Trung</span>
+          </button>
+          <button class="filter-button" type="button" data-region="south" aria-label="Địa điểm miền Nam">
+            <svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10v11M8 21h8M12 10c-4-1-6-4-6-7 4 0 6 2 6 7zm0 0c4-1 6-4 6-7-4 0-6 2-6 7zm0 0c-3-1-5-3-5-6M12 10c3-1 5-3 5-6"/></svg>
+            <span>Miền Nam</span>
+          </button>
         </div>
 
         <div class="places-grid">
@@ -153,13 +181,92 @@
   </footer>
 
   <script>
-    const menuButton = document.querySelector('.menu-toggle');
-    const navLinks = document.querySelector('.nav-links');
+    const categoryNames = {
+      sea: 'Du Lịch Biển',
+      mountain: 'Du Lịch Núi',
+      culture: 'Văn Hóa'
+    };
+    const categoryByPlace = {
+      'ha-long': 'sea',
+      'hoi-an': 'culture',
+      'hue': 'culture',
+      'da-lat': 'mountain',
+      'phu-quoc': 'sea',
+      'sapa': 'mountain',
+      'trang-an': 'mountain',
+      'nha-trang': 'sea',
+      'phong-nha': 'mountain',
+      'mu-cang-chai': 'mountain',
+      'ha-giang': 'mountain',
+      'cai-rang': 'culture',
+      'tra-vinh': 'culture',
+      'vinh-long': 'culture',
+      'ba-na': 'mountain',
+      'da-nang': 'sea',
+      'con-dao': 'sea',
+      'mui-ne': 'sea',
+      'ben-tre': 'culture',
+      'my-son': 'culture',
+      'cat-ba': 'sea',
+      'ba-be': 'mountain',
+      'cuc-phuong': 'mountain',
+      'ly-son': 'sea'
+    };
+    const urlParams = new URLSearchParams(window.location.search);
+    let selectedCategory = urlParams.get('category');
+    let selectedRegion = urlParams.get('region') || 'all';
+    const normalizeText = (value) => value
+      .toLocaleLowerCase('vi')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd');
+    let searchTerm = normalizeText((urlParams.get('search') || '').trim());
+    const placeCards = Array.from(document.querySelectorAll('.place-card'));
 
-    menuButton.addEventListener('click', () => {
-      const isOpen = navLinks.classList.toggle('open');
-      menuButton.setAttribute('aria-expanded', String(isOpen));
+    placeCards.forEach((card) => {
+      const placeLink = card.querySelector('a[href*="chi-tiet.html"]');
+      const placeKey = placeLink ? new URL(placeLink.href, window.location.href).searchParams.get('place') : null;
+      card.dataset.category = categoryByPlace[placeKey] || 'culture';
     });
+
+    if (selectedCategory && categoryNames[selectedCategory]) {
+      document.querySelector('.places-heading h2').textContent = categoryNames[selectedCategory];
+      document.querySelector('.places-heading .eyebrow').textContent = 'Chủ đề du lịch';
+    }
+
+    const regionNames = {
+      all: 'Điểm đến khắp ba miền',
+      north: 'Miền Bắc',
+      central: 'Miền Trung',
+      south: 'Miền Nam'
+    };
+    const filterButtons = Array.from(document.querySelectorAll('.filter-button'));
+    const applyPlaceFilters = () => {
+      placeCards.forEach((card) => {
+        const searchableText = normalizeText(card.textContent);
+        const matchesRegion = selectedRegion === 'all' || card.dataset.region === selectedRegion;
+        const matchesCategory = !selectedCategory || !categoryNames[selectedCategory] || card.dataset.category === selectedCategory;
+        const matchesSearch = !searchTerm || searchableText.includes(searchTerm);
+        card.hidden = !matchesRegion || !matchesCategory || !matchesSearch;
+      });
+    };
+    if (regionNames[selectedRegion]) {
+      filterButtons.forEach((button) => {
+        button.classList.toggle('active', button.dataset.region === selectedRegion);
+      });
+      if (selectedRegion !== 'all') {
+        document.querySelector('.places-heading h2').textContent = `Địa Điểm ${regionNames[selectedRegion]}`;
+        document.querySelector('.places-heading .eyebrow').textContent = regionNames[selectedRegion];
+      }
+    } else {
+      selectedRegion = 'all';
+    }
+    if (searchTerm) {
+      selectedCategory = null;
+      document.querySelector('.places-heading h2').textContent = `Kết quả tìm kiếm: ${urlParams.get('search').trim()}`;
+      document.querySelector('.places-heading .eyebrow').textContent = 'Địa điểm phù hợp';
+    }
+    applyPlaceFilters();
 
     document.querySelectorAll('.filter-button').forEach((button) => {
       button.addEventListener('click', () => {
@@ -167,13 +274,51 @@
         button.classList.add('active');
 
         const region = button.dataset.region;
-        document.querySelectorAll('.place-card').forEach((card) => {
-          card.hidden = region !== 'all' && card.dataset.region !== region;
-        });
+        selectedCategory = null;
+        searchTerm = '';
+        selectedRegion = region;
+        const regionUrl = new URL(window.location.href);
+        regionUrl.searchParams.delete('category');
+        regionUrl.searchParams.delete('search');
+        if (region === 'all') regionUrl.searchParams.delete('region');
+        else regionUrl.searchParams.set('region', region);
+        window.history.replaceState({}, '', regionUrl);
+        document.querySelector('.places-heading h2').textContent =
+          region === 'all' ? 'Khám Phá Nét Đẹp Việt Nam' : `Địa Điểm ${regionNames[region]}`;
+        document.querySelector('.places-heading .eyebrow').textContent = regionNames[region];
+        applyPlaceFilters();
       });
     });
 
     document.querySelectorAll('.place-card').forEach((card) => {
+      const image = card.querySelector('img');
+      const detailLink = card.querySelector('a[href*="chi-tiet.html"]');
+      const regionTag = card.querySelector('.region-tag');
+      if (regionTag && regionTag.parentElement !== card) card.appendChild(regionTag);
+      if (image) card.style.setProperty('--place-thumbnail', `url("${image.src}")`);
+
+      if (!card.querySelector('.place-favorite')) {
+        const favorite = document.createElement('button');
+        favorite.type = 'button';
+        favorite.className = 'place-favorite';
+        favorite.setAttribute('aria-label', 'Thêm vào yêu thích');
+        favorite.textContent = '♡';
+        favorite.addEventListener('click', () => {
+          const isFavorite = favorite.classList.toggle('active');
+          favorite.textContent = isFavorite ? '♥' : '♡';
+          favorite.setAttribute('aria-pressed', String(isFavorite));
+        });
+        card.appendChild(favorite);
+      }
+
+      if (detailLink && !card.querySelector('.place-detail-button')) {
+        const detailButton = document.createElement('a');
+        detailButton.className = 'place-detail-button';
+        detailButton.href = detailLink.href;
+        detailButton.textContent = 'Xem chi tiết →';
+        card.appendChild(detailButton);
+      }
+
       card.querySelectorAll('a[href*="chi-tiet.html"]').forEach((detailLink) => {
         const image = card.querySelector('img');
         const name = card.querySelector('h3')?.textContent.trim();

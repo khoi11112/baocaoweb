@@ -7,60 +7,124 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=25">
 </head>
 <body class="home-page">
   <header class="hero" id="trang-chu">
     <nav class="navbar container" aria-label="Điều hướng chính">
-      <a class="brand" href="#trang-chu">Du Lịch Việt Nam</a>
       <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
       <div class="nav-links">
-        <a class="active" href="index.html">Trang chủ</a>
-        <a href="gioi-thieu.html">Giới thiệu</a>
-        <a href="dia-diem.html">Địa điểm</a>
-        <a href="lien-he.html">Liên hệ</a>
-        <a href="chi-tiet.html">Chi tiết</a>
+        <a class="active" href="#trang-chu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg>
+          <span>Trang chủ</span>
+        </a>
+        <a href="dia-diem.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-13a7 7 0 1 0-14 0c0 6.8 7 13 7 13Zm0-10a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg>
+          <span>Địa điểm</span>
+        </a>
+        <a href="gioi-thieu.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-14a1.2 1.2 0 1 0 0-2.4A1.2 1.2 0 0 0 12 8Zm-1.2 2h2.4v7h-2.4z"/></svg>
+          <span>Giới thiệu</span>
+        </a>
+        <a href="lien-he.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM4 7l8 6 8-6"/></svg>
+          <span>Liên hệ</span>
+        </a>
       </div>
     </nav>
 
     <div class="hero-content container">
-      <h1>Khám Phá Việt Nam</h1>
-      <p>Trải nghiệm những địa điểm du lịch tuyệt vời nhất Việt Nam</p>
+      <p class="hero-kicker">Khám Phá Những</p>
+      <h1>Điểm Đến Tuyệt Vời</h1>
+      <p>Trải nghiệm Việt Nam bắt đầu hành trình khám phá vẻ đẹp đất nước!</p>
     </div>
-
+    <div class="hero-promo" aria-hidden="true">
+      <span>Du lịch Việt Nam</span>
+      <strong>Trải nghiệm trọn vẹn ♡</strong>
+    </div>
+    <div class="home-regions container" aria-label="Khám phá địa điểm theo khu vực">
+      <a href="dia-diem.html?region=north">
+        <span class="region-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 19 6-10 4 6 3-4 5 8H3z"></path></svg></span>
+        <span class="region-label"><strong>Miền Bắc</strong><small>Hùng vĩ, thơ mộng</small></span><span class="region-arrow" aria-hidden="true">›</span>
+      </a>
+      <a href="dia-diem.html?region=central">
+        <span class="region-icon region-icon-central" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 8 21m4-18 4 18M6 13h12M8 8h8M9 21h6"></path></svg></span>
+        <span class="region-label"><strong>Miền Trung</strong><small>Cổ kính, nên thơ</small></span><span class="region-arrow" aria-hidden="true">›</span>
+      </a>
+      <a href="dia-diem.html?region=south">
+        <span class="region-icon region-icon-south" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V9m0 2C7 11 5 8 5 5c4 0 7 2 7 6m0 0c5 0 7-3 7-6-4 0-7 2-7 6m-4 10h8"></path></svg></span>
+        <span class="region-label"><strong>Miền Nam</strong><small>Sôi động, hiện đại</small></span><span class="region-arrow" aria-hidden="true">›</span>
+      </a>
+      <a href="dia-diem.html">
+        <span class="region-icon region-icon-all" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"></rect><rect x="14" y="4" width="6" height="6" rx="1"></rect><rect x="4" y="14" width="6" height="6" rx="1"></rect><rect x="14" y="14" width="6" height="6" rx="1"></rect></svg></span>
+        <span class="region-label"><strong>Tất cả địa điểm</strong><small>Khám phá ngay</small></span><span class="region-arrow" aria-hidden="true">›</span>
+      </a>
+    </div>
+    <div class="hero-dots" aria-hidden="true"><i class="active"></i><i></i><i></i><i></i><i></i><i></i></div>
   </header>
 
   <main>
-    <section class="subscribe" id="dang-ky">
-      <h2>Đăng Ký Nhận Thông Tin</h2>
-      <form class="subscribe-form">
-        <label class="sr-only" for="email">Địa chỉ email</label>
-        <input id="email" type="email" placeholder="Nhập email của bạn..." required>
-        <button type="submit">Đăng ký</button>
-      </form>
-    </section>
-
     <section class="destinations home-destinations" aria-label="Chủ đề du lịch">
       <div class="destination-heading">
-        <h2>ĐIỂM ĐẾN ĐƯỢC YÊU THÍCH</h2>
-        <p>Gợi ý những hành trình đáng nhớ để bạn khám phá Việt Nam.</p>
+        <h2>Khám Phá Theo Chủ Đề</h2>
+        <p>Chọn trải nghiệm bạn yêu thích</p>
       </div>
-      <div class="container destination-grid">
-        <article class="destination-card">
-          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="Du lịch biển">
-          <h3>Du Lịch Biển</h3>
-          <p>Thưởng thức những bãi biển tuyệt đẹp với nước biển xanh ngắt.</p>
-        </article>
-        <article class="destination-card">
-          <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=700&q=80" alt="Du lịch núi">
-          <h3>Du Lịch Núi</h3>
-          <p>Khám phá những ngọn núi hùng vĩ và cảnh quan thiên nhiên.</p>
-        </article>
-        <article class="destination-card">
-          <img src="https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?auto=format&fit=crop&w=700&q=80" alt="Văn hóa Việt Nam">
-          <h3>Văn Hóa</h3>
-          <p>Trải nghiệm văn hóa phong phú và ẩm thực đặc sắc.</p>
-        </article>
+      <div class="container featured-layout">
+        <div class="featured-grid">
+          <article class="featured-card">
+            <a class="featured-image" href="dia-diem.html?category=sea" aria-label="Khám phá du lịch biển">
+              <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=85" alt="Vịnh Hạ Long và du lịch biển">
+              <span class="featured-badge">BIỂN</span>
+            </a>
+            <button class="featured-favorite" type="button" aria-label="Thêm du lịch biển vào yêu thích" aria-pressed="false">♡</button>
+            <div class="featured-info category-info">
+              <img class="featured-thumb" src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=120&q=80" alt="">
+              <div class="featured-copy">
+                <a class="featured-title" href="dia-diem.html?category=sea">Du lịch biển</a>
+                <span class="featured-location">Biển đảo Việt Nam</span>
+              </div>
+              <a class="featured-cta" href="dia-diem.html?category=sea">Khám phá →</a>
+            </div>
+          </article>
+          <article class="featured-card">
+            <a class="featured-image" href="dia-diem.html?category=mountain" aria-label="Khám phá du lịch núi">
+              <img src="https://tse4.mm.bing.net/th/id/OIP.l53f-tvYGfuY45Ti82FTagHaFi?r=0&pid=Api&h=700&P=0" alt="Núi rừng Sa Pa">
+              <span class="featured-badge">NÚI</span>
+            </a>
+            <button class="featured-favorite" type="button" aria-label="Thêm du lịch núi vào yêu thích" aria-pressed="false">♡</button>
+            <div class="featured-info category-info">
+              <img class="featured-thumb" src="https://tse4.mm.bing.net/th/id/OIP.l53f-tvYGfuY45Ti82FTagHaFi?r=0&pid=Api&h=120&P=0" alt="">
+              <div class="featured-copy">
+                <a class="featured-title" href="dia-diem.html?category=mountain">Du lịch núi</a>
+                <span class="featured-location">Núi rừng Việt Nam</span>
+              </div>
+              <a class="featured-cta" href="dia-diem.html?category=mountain">Khám phá →</a>
+            </div>
+          </article>
+          <article class="featured-card">
+            <a class="featured-image" href="dia-diem.html?category=culture" aria-label="Khám phá văn hóa Việt Nam">
+              <img src="https://tse4.mm.bing.net/th/id/OIP.1zq4a7G007iHUBybiLxrTwHaEn?r=0&pid=Api&h=700&P=0" alt="Phố cổ Hội An về đêm">
+              <span class="featured-badge">VĂN HÓA</span>
+            </a>
+            <button class="featured-favorite" type="button" aria-label="Thêm văn hóa vào yêu thích" aria-pressed="false">♡</button>
+            <div class="featured-info category-info">
+              <img class="featured-thumb" src="https://tse4.mm.bing.net/th/id/OIP.1zq4a7G007iHUBybiLxrTwHaEn?r=0&pid=Api&h=120&P=0" alt="">
+              <div class="featured-copy">
+                <a class="featured-title" href="dia-diem.html?category=culture">Văn hóa</a>
+                <span class="featured-location">Di sản và bản sắc Việt</span>
+              </div>
+              <a class="featured-cta" href="dia-diem.html?category=culture">Khám phá →</a>
+            </div>
+          </article>
+        </div>
+        <aside class="home-promo-card">
+          <a href="dia-diem.html" class="home-promo-link">
+            <span class="promo-more">Xem tất cả →</span>
+            <span class="promo-copy">Việt Nam<br>đang chờ bạn!</span>
+            <span class="promo-swoosh" aria-hidden="true">✈</span>
+            <span class="promo-cta">Khám phá ngay →</span>
+          </a>
+        </aside>
       </div>
     </section>
   </main>
@@ -87,13 +151,12 @@
       });
     });
 
-    document.querySelector('.subscribe-form').addEventListener('submit', (event) => {
-      event.preventDefault();
-      const input = event.currentTarget.querySelector('input');
-      if (input.value.trim()) {
-        event.currentTarget.querySelector('button').textContent = 'Đã đăng ký';
-        input.value = '';
-      }
+    document.querySelectorAll('.featured-favorite').forEach((button) => {
+      button.addEventListener('click', () => {
+        const isFavorite = button.getAttribute('aria-pressed') !== 'true';
+        button.setAttribute('aria-pressed', String(isFavorite));
+        button.textContent = isFavorite ? '♥' : '♡';
+      });
     });
 
   </script>
