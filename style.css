@@ -5922,11 +5922,12 @@ footer a {
 
 @media (max-width: 760px) {
   .home-page .nav-links {
-    width: 100%;
-    margin: 0;
+    width: max-content;
+    max-width: 100%;
+    margin: 0 2% 0 auto;
     flex-direction: row;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-end;
     gap: clamp(6px, 2vw, 12px);
   }
 
