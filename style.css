@@ -5735,6 +5735,84 @@ footer a {
   }
 }
 
+@media (max-width: 760px) {
+  .about-showcase-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+  }
+
+  .about-showcase-main,
+  .about-story {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .about-showcase-main {
+    flex: 1 1 auto;
+  }
+
+  .about-story {
+    min-height: 0;
+    flex: 0 1 auto;
+  }
+
+  .about-story-layout {
+    width: calc(100% - 28px);
+    max-width: 100%;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-showcase-page .about-copy {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .about-promises {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .about-collage {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .about-stats {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 240px) {
+  .about-nav-links {
+    width: 100%;
+    margin: 0;
+    justify-content: space-between;
+    gap: 2px;
+  }
+
+  .about-nav-links a {
+    flex: 0 1 auto;
+    gap: 0;
+    padding-inline: 3px;
+    font-size: clamp(7px, 3.8vw, 9px);
+  }
+
+  .about-nav-links a.active {
+    padding-inline: 5px;
+  }
+
+  .about-nav-links svg {
+    display: none;
+  }
+}
+
 .about-nav-links a,
 .home-page .nav-links a {
   gap: 6px;
@@ -5809,6 +5887,36 @@ footer a {
   .detail-showcase-page .about-nav-links svg {
     width: 12px;
     height: 12px;
+  }
+}
+
+@media (max-width: 240px) {
+  .about-nav-links {
+    gap: 0;
+  }
+
+  .about-nav-links a {
+    gap: 0;
+    padding-inline: 1px;
+    font-size: clamp(7px, 3.8vw, 9px);
+  }
+
+  .about-nav-links a.active {
+    padding-inline: 3px;
+  }
+
+  .about-nav-links svg {
+    display: none;
+  }
+
+  .about-title-row h1 {
+    font-size: clamp(24px, 12vw, 30px);
+  }
+
+  .about-title-plane {
+    right: -20px;
+    width: 18px;
+    height: 18px;
   }
 }
 
